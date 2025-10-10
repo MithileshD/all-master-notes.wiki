@@ -1,10 +1,6 @@
-# How will you add an element at the END of an array ?
+# Array manipulation methods
 
-**Answer :**
- 
-> ❌ Array.push() vs ✅ Array.concat(newElement)
-
-***
+## 1) ❌ Array.push() vs ✅ Array.concat(newElement)
 
 **Syntax :**
 
