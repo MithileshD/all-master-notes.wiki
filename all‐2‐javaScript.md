@@ -1,4 +1,4 @@
-#### How will you add an element at the END of an array ?
+## How will you add an element at the END of an array ?
 
 > ❌ Array.push() vs ✅ Array.concat(newElement)
 > ```javascript
