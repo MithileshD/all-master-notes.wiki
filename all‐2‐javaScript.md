@@ -1,16 +1,18 @@
 # How will you add an element at the END of an array ?
 
-### Answer :
+**Answer :**
  
 > ❌ Array.push() vs ✅ Array.concat(newElement)
 
 ***
-### Syntax :
+
+**Syntax :**
+
 > ❌ Array.push() vs ✅ Array.concat(newElement)
 
 ***
 
-### Example : 
+**Example :**
 
 > ✅ Using Array.concat() > mutates original array > NO
 
@@ -28,14 +30,14 @@
 
 ```
 
-### Edge cases if any :
+**Edge cases if any :**
  
 > Nope
 
-### Detailed Explanation:
+**Detailed Explanation :**
  
 > Nope
 
-### For further reading:
+**For further reading:**
  
 > Nope
