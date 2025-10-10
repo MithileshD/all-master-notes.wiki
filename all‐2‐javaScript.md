@@ -16,7 +16,233 @@
 		console.log(arr);  	// Output: [1, 2, 3, 4]
 ```
 
-✅ Spread syntax (...) (ES6+)
+1.  [all-JavaScript](#all-javascript) <br/>
+    1.1. [What does 'this' refers to?](#subheading-11) <br/>
+    1.2. [Explain  call() , apply() & bind()?](#subheading-12) <br/>
+    1.3. [ES6 New Feature : Spread Operator, Rest Operator & Destructuring](#subheading-13) <br/>
+    1.4. [Shallow vs Deep Copy](#subheading-14) <br/><br/>
 
-var s = "JavaScript syntax highlighting";
-alert(s);
+
+---
+# all-JavaScript
+## Subheading 11
+### What does 'this' refers to ?
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+<b>Last point v.imp!</b>
+
+![alt text](./images/image-996.png)
+
+</details>
+______________________________________________________________________
+
+## Subheading 12
+### Explain  call() , apply() & bind() ?
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+### Note: They don't work with arrow functions!
+
+Call method 
+
+![alt text](image-20.png)
+![alt text](./images/image-999.png)
+
+Apply method
+
+![alt text](image-19.png)
+![alt text](./images/image-997.png)
+
+Bind method
+
+![alt text](image-18.png)
+![alt text](./images/image-998.png)
+
+</details>
+______________________________________________________________________
+
+## Subheading 13
+### ES6 New Feature : Spread Operator, Rest Operator & Destructuring
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+Spread operator
+
+![alt text](image-5.png)
+
+numbersCombined will be [1, 2, 3, 4, 5, 6]
+
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+
+Rest Operator
+
+![alt text](image-3.png)
+
+</details>
+______________________________________________________________________
+
+## Subheading 14
+###  Shallow vs Deep Copy
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+# Shallow Copy
+![alt text](image-4.png)
+
+# Deep Copy for non-nested objects
+![alt text](image-6.png)
+![alt text](image-7.png)
+![alt text](image-8.png)
+![alt text](image-9.png)
+
+## Full proof way to Deep copy 
+
+### structuredClone() global function <br/>
+
+(except non-serializable objects, for example, functions (with closures), Symbols, objects that represent HTML elements in the HTML DOM API, recursive data, and many other cases.)
+
+![alt text](image-10.png)
+
+
+</details>
+
+______________________________________________________________________
+
+## Subheading 15
+### Array Methods - toDo
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+![alt text](image-11.png)
+
+</details>
+
+______________________________________________________________________
+
+## Subheading 16
+### String Methods - toDo
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+Answer!
+
+</details>
+
+______________________________________________________________________
+
+## Subheading 17
+### Closures
+
+<details>
+
+```javascript
+const element = <h1>Hello, JSX!</h1>;
+```
+
+A closure gives a function access to its outer scope. 
+
+In other words, a closure is the combination of a function enclosed with references to its surrounding state i.e. the lexical environment. 
+
+### What is lexical scoping in closures?
+
+![alt text](image-12.png)
+
+![alt text](image-13.png)
+
+The console.log() statement within the displayName() function successfully displays the value of the name variable, which is declared in its parent function. 
+
+This is an example of lexical scoping.
+
+Nested functions have access to variables declared in their outer scope.
+
+## Will the following work as expected or not?
+
+![alt text](image-14.png)
+
+No matter what field you focus, only the message about your age will be displayed!! 
+
+Reason:
+![alt text](image-15.png)
+
+## How to solve this bug ?
+
+Solution: You have to use the let or const keyword instead of var.
+
+![alt text](image-16.png)
+
+</details>
+______________________________________________________________________
+
+
+## Subheading 18
+### What's the diff. b/n arrow & ES5 function?
+
+<details>
+
+
+### 1. Call apply bind work with ES5 functions but not arrow functions;
+
+![alt text](image-17.png)
+
+![alt text](image-22.png)
+
+### 2.	“arguments” object works only inside ES5 function while "spread operator" works only inside Arrow function
+
+![alt text](image-21.png)
+
+![alt text](image-23.png)
+
+![alt text](image-24.png)
+
+### 2. ES5 function can be accessed before they are declared  but not Arrow function.
+
+![alt text](image-27.png)
+
+![alt text](image-26.png)
+
+### 3. this value ES5 function has its own 'this' but Arrow function don't.
+
+Regular functions have their own this context. Depends on how you call or execute the function.
+
+Arrow functions, do not have their own this context. They capture the this value from the surrounding lexical context in which the arrow function was created.
+
+
+### 4. Prototype property by default existis for ES5 function but not for Arrow function.
+
+Any function declared in JS except Arrow functions have a default property called prototype. 
+Accessing prototype of an arrow function gives undefined as below,
+
+![alt text](image-25.png)
+
+### By default, the prototype of any function's (ES5 only) prototype property is Object.prototype  
+
+### Object.prototype.__proto__ is null 
+
+</details>
+______________________________________________________________________
